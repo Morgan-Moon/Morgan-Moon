@@ -26,13 +26,13 @@ Web & Node.js developer based in the UK. I build web apps and Discord bots at <a
 <!--START_SECTION:waka-->
 
 ```txt
-Total Time: 1 hr 25 mins
+Total Time: 1 hr 2 mins
 
-Markdown     1 hr 2 mins           ██████████████████▒░░░░░░   72.81 %
-YAML         16 mins               ████▓░░░░░░░░░░░░░░░░░░░░   18.89 %
-TypeScript   4 mins                █▒░░░░░░░░░░░░░░░░░░░░░░░   04.97 %
-CSS          1 min                 ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.12 %
-Python       1 min                 ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.21 %
+Markdown     44 mins               █████████████████▓░░░░░░░   70.46 %
+YAML         11 mins               ████▓░░░░░░░░░░░░░░░░░░░░   18.18 %
+TypeScript   4 mins                █▓░░░░░░░░░░░░░░░░░░░░░░░   06.80 %
+CSS          1 min                 ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.90 %
+Python       1 min                 ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.66 %
 ```
 
 <!--END_SECTION:waka-->
